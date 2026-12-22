@@ -17,8 +17,4 @@ The first public devlogs will be available soon.
 
 ---
 
-## Other Projects
-
-### TeleportBlock
-
-Minecraft mod for NeoForge featuring linked teleportation blocks and survival-friendly gameplay mechanics.
+## [Projects](https://github.com/Aeldrin/Aeldrinprojects)
